@@ -1,0 +1,3 @@
+A lightweight publish-subcribe protocol for iot communication
+it works on publish model with the three main components
+publisher,broker,subscriber
